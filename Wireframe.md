@@ -1,1 +1,1 @@
-Welcome to the WhatToCook wiki!
+![Wireframe](https://imgur.com/a/GzEBU)
